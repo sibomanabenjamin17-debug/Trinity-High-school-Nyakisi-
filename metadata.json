@@ -1,0 +1,8 @@
+{
+  "name": "Remix Trinity High School, Nyakisi",
+  "description": "Official redesigned website for Trinity High School, Nyakisi in Kyenjojo District, Western Uganda — Quest for the Highest. O\u0027Level \u0026 A\u0027Level academics, admissions, leadership, Life Line Medical Center, and alumni stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
